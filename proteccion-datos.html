@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Protección de datos: lo esencial · CEIP San Lucas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f1; --surface:#fff; --ink:#15252a; --muted:#56686d; --line:#d5dfdd;
+  --accent:#1c5a6b; --accent-soft:#dcebee; --ok:#2f7a4b; --ok-soft:#dff0e4;
+  --warn:#9a6a06; --warn-soft:#fbf0d6; --no:#a3392f; --no-soft:#f8e1de;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.top a{font-weight:700;text-decoration:none}
+.top button{font:inherit;font-weight:700;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:8px 16px;cursor:pointer}
+header.hero{background:var(--accent);color:#fff;border-radius:18px;padding:28px 30px;display:flex;gap:24px;align-items:center}
+header.hero > div{flex:1 1 auto;min-width:0}
+.hero .shield{flex:0 0 auto;width:84px;height:84px}
+.hero h1{font-family:var(--display);font-size:clamp(30px,4.5vw,46px);line-height:1.02;margin:0;letter-spacing:-.5px}
+.hero p{margin:8px 0 0;font-size:17px;max-width:720px;opacity:.95}
+.hero .src{font-size:13px;opacity:.85;margin-top:10px}
+.key > svg{flex:0 0 auto}
+.key{margin:18px 0;background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.key b{font-family:var(--display);font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column}
+.card h2{font-family:var(--display);font-size:21px;line-height:1.15;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.card li{display:flex;gap:9px;align-items:flex-start;font-size:15px}
+.card li svg{flex:0 0 auto;margin-top:2px}
+.ok{border-top:6px solid var(--ok)} .ok h2{color:var(--ok)}
+.warn{border-top:6px solid var(--warn)} .warn h2{color:var(--warn)}
+.no{border-top:6px solid var(--no)} .no h2{color:var(--no)}
+.info{border-top:6px solid var(--accent)} .info h2{color:var(--accent)}
+.ico{width:34px;height:34px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ok .ico{background:var(--ok-soft)} .warn .ico{background:var(--warn-soft)} .no .ico{background:var(--no-soft)} .info .ico{background:var(--accent-soft)}
+.span2{grid-column:span 2}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+.step{background:var(--no-soft);border-radius:12px;padding:12px;font-size:15px}
+.step .n{font-family:var(--display);font-weight:800;font-size:22px;color:var(--no);line-height:1}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.contact{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.contact{overflow-wrap:anywhere}
+.contact b{display:block;font-family:var(--display);font-size:16px}
+footer{margin-top:18px;font-size:13px;color:var(--muted)}
+@media (max-width:860px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr))} .span2{grid-column:span 2} }
+@media (max-width:600px){ .grid,.steps,.contacts{grid-template-columns:1fr} .span2{grid-column:auto} .card ul[style]{grid-template-columns:1fr!important} header.hero{padding:22px;flex-direction:column;align-items:flex-start} .hero .shield{width:60px;height:60px} }
+@media print{
+  @page{size:A4;margin:10mm}
+  body{background:#fff;font-size:11px}
+  .top{display:none}
+  .wrap{max-width:none;padding:0}
+  header.hero{padding:12px 18px;border-radius:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero h1{font-size:26px} .hero p{font-size:12px} .hero .src{font-size:10px;margin-top:6px} .hero .shield{width:60px;height:60px}
+  .key{margin:8px 0;padding:8px 12px;font-size:11px} .key b{font-size:13px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .span2{grid-column:span 2}
+  .card{padding:9px 11px;border-radius:10px;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .card h2{font-size:14px} .card li{font-size:10px;line-height:1.3} .card ul{gap:4px} .card .tag{display:none} .card h2{margin-bottom:6px}
+  .ico{width:26px;height:26px} .ico svg{width:16px;height:16px}
+  .step,.contact{font-size:10px;padding:6px 9px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .step .n{font-size:17px} .contact b{font-size:13px}
+  footer{font-size:9.5px;margin-top:6px}
+  .evita{grid-column:span 3} .evita ul[style]{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px 12px!important}
+  .pasa{grid-column:span 1} .pasa .steps{grid-template-columns:1fr;gap:5px} .step .n{display:inline;font-size:14px;margin-right:4px}
+  .contacts{gap:5px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="./">&larr; Volver al portal</a>
+    <button type="button" onclick="window.print()">Imprimir o guardar en PDF</button>
+  </div>
+
+  <header class="hero">
+    <svg class="shield" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 L56 13 V30 C56 45 46 56 32 60 C18 56 8 45 8 30 V13 Z" fill="#ffffff" opacity=".16"/><path d="M32 4 L56 13 V30 C56 45 46 56 32 60 C18 56 8 45 8 30 V13 Z" fill="none" stroke="#fff" stroke-width="3"/><rect x="22" y="29" width="20" height="16" rx="3" fill="#fff"/><path d="M26 29 V24 a6 6 0 0 1 12 0 V29" fill="none" stroke="#fff" stroke-width="3"/><circle cx="32" cy="36" r="2.4" fill="#1c5a6b"/><rect x="31" y="37" width="2" height="4" rx="1" fill="#1c5a6b"/></svg>
+    <div>
+      <h1>Protección de datos en el cole: lo esencial</h1>
+      <p>Resumen práctico para el profesorado de la nueva Guía de la Agencia Española de Protección de Datos para el ámbito educativo.</p>
+      <div class="src">Fuentes: Guía AEPD «Protección de datos personales en el ámbito educativo» (noviembre 2026) y Nota interior de la Secretaría General Técnica de la Consejería (9 de diciembre de 2026). Ante cualquier duda, prevalecen la guía completa y la normativa.</div>
+    </div>
+  </header>
+
+  <div class="key">
+    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#dcebee"/><path d="M12 7v6" stroke="#1c5a6b" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1.4" fill="#1c5a6b"/></svg>
+    <div><b>La regla de oro:</b> usamos los datos del alumnado solo para educar y orientar, solo los necesarios, solo quien los necesita y solo con las herramientas que nos da la Consejería. Todo lo que tratamos es confidencial, también después de dejar el centro.</div>
+  </div>
+
+  <div class="grid">
+
+    <section class="card info">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="none" stroke="#1c5a6b" stroke-width="2"/><circle cx="16.5" cy="9.5" r="2.6" fill="none" stroke="#1c5a6b" stroke-width="2"/><path d="M2.5 19c.6-3.4 3-5.2 5.5-5.2s4.9 1.8 5.5 5.2M13.5 18.5c.5-2.6 2-3.9 3.6-3.9 1.7 0 3.2 1.3 3.7 3.9" fill="none" stroke="#1c5a6b" stroke-width="2" stroke-linecap="round"/></svg></span>Quién es quién</h2>
+      <div class="tag">Responsabilidades</div>
+      <ul>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span><b>Responsable de los datos:</b> la Consejería (la Dirección General de la que dependemos), no el colegio ni cada docente.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span><b>Delegación de Protección de Datos (DPD):</b> asesora y resuelve dudas. Tiene preguntas frecuentes y modelos en su web.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span><b>Dirección del centro:</b> organiza y aplica las instrucciones de la Consejería.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span><b>Coordinador de bienestar:</b> actúa si se difunden imágenes o datos de un alumno, o ante cualquier riesgo para su seguridad.</span></li>
+      </ul>
+    </section>
+
+    <section class="card ok">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#2f7a4b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Sí puedes</h2>
+      <div class="tag">Función educativa · no hace falta consentimiento</div>
+      <ul>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" fill="none" stroke="#2f7a4b" stroke-width="2.2" stroke-linecap="round"/></svg><span>Recoger y usar los datos necesarios para educar y orientar a tu alumnado.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" fill="none" stroke="#2f7a4b" stroke-width="2.2" stroke-linecap="round"/></svg><span>Conocer la salud que necesitas para cuidarlos (alergias, medicación, TDAH, discapacidad…), también en salidas y excursiones.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" fill="none" stroke="#2f7a4b" stroke-width="2.2" stroke-linecap="round"/></svg><span>Consultar el expediente de tus alumnos. El de los demás, no.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" fill="none" stroke="#2f7a4b" stroke-width="2.2" stroke-linecap="round"/></svg><span>Grabar o fotografiar actividades de clase previstas en la programación, con un dispositivo del centro y solo para uso del grupo.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" fill="none" stroke="#2f7a4b" stroke-width="2.2" stroke-linecap="round"/></svg><span>Poner listas de clase o de actividades en tablones dentro del colegio.</span></li>
+      </ul>
+    </section>
+
+    <section class="card warn">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5" fill="none" stroke="#9a6a06" stroke-width="2"/><path d="M8.5 9h7M8.5 12.5h7M8.5 16h4" stroke="#9a6a06" stroke-width="2" stroke-linecap="round"/></svg></span>Necesita autorización</h2>
+      <div class="tag">Consentimiento de las familias</div>
+      <ul>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="2" fill="none" stroke="#9a6a06" stroke-width="2"/></svg><span>Publicar fotos o vídeos en los que se reconozca a un alumno: web, blog, redes sociales o revista.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="2" fill="none" stroke="#9a6a06" stroke-width="2"/></svg><span>Una autorización distinta para cada canal (web, redes…), nunca una genérica ni con casillas ya marcadas.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="2" fill="none" stroke="#9a6a06" stroke-width="2"/></svg><span>Dar datos a un museo, teatro o empresa que visitamos para sus propios fines.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="2" fill="none" stroke="#9a6a06" stroke-width="2"/></svg><span>Pasar datos de alumnos o familias al AMPA.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="2" fill="none" stroke="#9a6a06" stroke-width="2"/></svg><span>Si una familia no autoriza las fotos, el alumno participa igual en la actividad: simplemente no aparece.</span></li>
+      </ul>
+    </section>
+
+    <section class="card no span2 evita">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#a3392f" stroke-width="2.2"/><path d="M6 6l12 12" stroke="#a3392f" stroke-width="2.2"/></svg></span>Evita</h2>
+      <div class="tag">Lo que más problemas da</div>
+      <ul style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px">
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Grabar o hacer fotos al alumnado con tu <b>móvil personal</b>.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Crear <b>grupos de WhatsApp</b> con alumnos o con familias. La AEPD no lo recomienda: usa los canales oficiales (Raíces, correo de EducaMadrid).</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Enviar <b>fotos de alumnos por mensajería</b> a las familias.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Introducir datos de alumnos en <b>herramientas de IA</b> abiertas o en tus cuentas personales. Quitar el nombre no lo hace anónimo.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Usar <b>apps o plataformas</b> que la Consejería no ha autorizado. Si te interesa una, proponla a dirección.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Mandar correos a varias familias <b>sin copia oculta (CCO)</b>.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Llevar datos de alumnos en <b>pendrives</b> sin cifrar.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/></svg><span>Publicar <b>notas con nombres</b> o cualquier dato de alumnos en abierto en internet.</span></li>
+      </ul>
+    </section>
+
+    <section class="card info">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10" fill="none" stroke="#1c5a6b" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 20v-5.5h5V20" fill="none" stroke="#1c5a6b" stroke-width="2"/></svg></span>Con las familias</h2>
+      <div class="tag">Quién puede saber qué</div>
+      <ul>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span>Padre y madre con patria potestad reciben la misma información, aunque estén separados, salvo resolución judicial que lo impida.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span>Otros familiares (abuelos, tíos…), solo con autorización que conste en el expediente.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span>En festivales y actos, las familias pueden grabar para uso privado. Difundirlo en redes es responsabilidad suya.</span></li>
+        <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#1c5a6b"/></svg><span>Una familia puede grabar una tutoría en la que participa para uso personal o como prueba, pero no difundirla.</span></li>
+      </ul>
+    </section>
+
+    <section class="card no span2 pasa">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5L21.5 20H2.5Z" fill="none" stroke="#a3392f" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5" stroke="#a3392f" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.2" fill="#a3392f"/></svg></span>Si pasa algo</h2>
+      <div class="tag">Pérdida de un dispositivo, un correo a quien no era, un acceso indebido, fotos de un alumno difundidas…</div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><b>Avisa a dirección en el momento.</b> No esperes a ver si tiene consecuencias.</div>
+        <div class="step"><div class="n">2</div><b>Cuenta qué ha pasado</b> y qué datos se han visto afectados. Se documenta siempre.</div>
+        <div class="step"><div class="n">3</div><b>La Consejería decide</b> si se notifica a la AEPD (en 72 horas) y a las familias. Si hay imágenes de un alumno, interviene el coordinador de bienestar.</div>
+      </div>
+    </section>
+
+    <section class="card info">
+      <h2><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="#1c5a6b" stroke-width="2"/><path d="M3.5 7l8.5 6.5L20.5 7" fill="none" stroke="#1c5a6b" stroke-width="2"/></svg></span>A quién preguntar</h2>
+      <div class="tag">Contactos</div>
+      <div class="contacts" style="grid-template-columns:1fr">
+        <div class="contact"><b>DPD de la Consejería</b><a href="mailto:protecciondatos.educacion@madrid.org">protecciondatos.educacion@madrid.org</a></div>
+        <div class="contact"><b>Canal joven de la AEPD</b><a href="mailto:canaljoven@aepd.es">canaljoven@aepd.es</a> · 900 293 183</div>
+        <div class="contact"><b>Familias que quieran ejercer sus derechos</b>Registro Electrónico de la Comunidad de Madrid. Reclamaciones con el asunto «Reclamación en materia de protección de datos».</div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>Infografía elaborada por el equipo directivo del CEIP San Lucas a partir de la Guía de la AEPD y la Nota interior de la Consejería. Es un resumen: no sustituye a la guía completa ni a la normativa. La guía completa está en el portal, en Documentos.</footer>
+</div>
+</body>
+</html>
